@@ -17,7 +17,7 @@ Progressive Striker Challenge Difficulty: Each successive instance unlocks the n
 Progressive Charge: An ability unlock. The first unlocks Charge, the second Skillshot, and the third Megastrike.
 Any 'Ability': Unlocks the relevant ability. Abilities include Hit, Slide Tackle, Lob, Items, and Deke.
 Any 'Captain': Unlocks the relevant captain.
-Any 'Sidekick': Unlocks one use of the relevant sidekick. There are three of each sidekick in the randomizer. If you only have one Boo item, you can only use one Boo on your team.
+Any 'Sidekick': Unlocks one use of the relevant sidekick. There are three of each sidekick in the randomizer. For example, if you only have one Boo item, you can only use one Boo on your team.
 Any 'Cheat': Unlocks the relevant cheat for use in Domination Mode.
 ```
 
